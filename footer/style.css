@@ -1,0 +1,9 @@
+*{
+    margin: 0px;
+}
+.footer{
+    display: flex;
+}
+.list{
+    display: flex;
+}
