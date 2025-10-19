@@ -1,9 +1,135 @@
-*{
+@import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap');
+
+
+* {
     margin: 0px;
+    font-family: Figtree, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Arial, Noto Sans, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol, Noto Color Emoji;
 }
-.footer{
+
+.fulldiv {
     display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    background-color: rgb(255, 247, 237);
+    background-image: url("https://themewagon.github.io/FaunaFlora/fauna-assets/footer/waves-lines-left-bottom.png");
+    background-repeat: no-repeat;
+    background-position: bottom left;
+    background-size: contain;
+    padding: 60px 80px;
+    gap: 40px;
 }
-.list{
+
+.list {
     display: flex;
+    flex-wrap: wrap;
+    gap: 60px;
+
+
+
+    ul {
+        padding: 0;
+        list-style: none;
+    }
+}
+
+.logofooter {
+    margin-right: 40px;
+
+}
+
+.logofooter img {
+    width: 160px;
+
+}
+
+.list div {
+    min-width: 120px;
+}
+
+.list div h3 {
+    color: rgb(2, 44, 34);
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.list div li {
+    margin: 6px 0;
+}
+
+.list div li a:hover {
+    color: rgb(2, 44, 34);
+}
+
+
+.list div li a {
+    text-decoration: none;
+    color: rgb(86, 86, 86);
+    font-size: 15px;
+    transition: color 0.3s ease;
+}
+
+.getintouch {
+    background-color: rgb(2, 44, 34);
+    border-radius: 20px;
+    padding: 30px;
+    width: 350px;
+    min-height: 300px;
+    color: azure;
+
+    h5 {
+        font-size: 22px;
+        font-weight: 700;
+        margin-bottom: 10px;
+    }
+
+    p {
+        font-size: 15px;
+        line-height: 1.5;
+        margin-bottom: 20px;
+
+    }
+
+    div {
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+
+        input {
+            width: 100%;
+            padding: 14px 20px;
+            border: none;
+            border-radius: 40px;
+            background-color: #fff;
+            font-size: 16px;
+            color: #0E2E23;
+            margin-bottom: 15px;
+            outline: none;
+            box-sizing: border-box;
+        }
+
+        input::placeholder {
+            color: #999;
+        }
+
+        a {
+            display: block;
+            width: 100%;
+            text-align: center;
+            background-color: #C8F560;
+            color: #0E2E23;
+            font-weight: 600;
+            font-size: 16px;
+            text-decoration: none;
+            padding: 14px 0;
+            border-radius: 40px;
+            transition: all 0.3s ease;
+        }
+
+        a:hover {
+            background-color: rgb(247, 247, 247);
+        }
+    }
+
 }
